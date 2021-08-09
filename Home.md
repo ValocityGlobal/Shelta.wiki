@@ -7,4 +7,4 @@ Welcome to the Shelta wiki! This is a place to find all the information you will
 
 # Contributing Guidelines
 
-# Code of conduct
+# Code of Conduct
