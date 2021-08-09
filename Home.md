@@ -5,6 +5,6 @@ Welcome to the Shelta wiki! This is a place to find all the information you will
 
 >We would like to empower homeless shelters to use this as a tool to connect with those in need as well as collect information on how many people that are being turned away so that data can be raised to the government to identify the need for more shelters in specific areas.
 
-# Contributing guidelines
+# Contributing Guidelines
 
 # Code of conduct
