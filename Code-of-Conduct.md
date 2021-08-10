@@ -28,7 +28,7 @@
 ### Who receives the violation report?
 - All responses to reports of conduct violations will be managed by a Code of Conduct Committee ("the committee") which is comprised of a group of Valocity Employees (which could change in the future depending on the contributor relationships established along the way).
 
-- The Committee is comprised of three Valocity employees that donate their free time to this amazing cause.
+- The Committee is comprised of Valocity employees that donate their free time to this amazing cause.
 
 ### How long does it take to hear back from a reported violation?
 - When a report is sent to the committee they will reply to the report to confirm receipt. This reply will be sent within 72 hours, and the committee should strive to respond much quicker than that.
