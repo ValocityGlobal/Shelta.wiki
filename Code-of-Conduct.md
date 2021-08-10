@@ -32,3 +32,19 @@
 
 ### How long does it take to hear back from a reported violation?
 - When a report is sent to the committee they will reply to the report to confirm receipt. This reply will be sent within 72 hours, and the committee should strive to respond much quicker than that.
+
+### What happens after you file a report?
+- You will receive an email acknowledging receipt.
+
+The working group will meet to review the incident and determine:
+
+ - What happened.
+ - Whether this event constitutes a code of conduct violation.
+ - Who the bad actor was.
+ - Whether this is an ongoing situation, or if there is a threat to anyone's physical safety.
+ - If this is determined to be an ongoing incident or a threat to physical safety, the working groups' immediate priority will be to protect everyone involved. This means we may delay an "official" response until we believe that the situation has ended and that everyone is physically safe.
+
+Once the working group has a complete account of the events they will make a decision as to how to response. Responses may include:
+
+ - Nothing (if we determine no violation occurred).
+ - A private reprimand from the working group to the individual(s) involved.
