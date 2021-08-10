@@ -1,3 +1,3 @@
-Everyone is invited to participate in the Shelta project: we want to create a welcoming and friendly environment. 
+Thank you for your interest to contribute to Shelta. With your generous time and talent, together we can make this platform a reality. Everyone is invited to participate in the Shelta project: we hope to create a welcoming and friendly environment for you to contribute in.
 
 Harassment of participants or other unethical and unprofessional behavior will not be tolerated in our spaces. <!--Report any issues to @valocityglobal.com-->
