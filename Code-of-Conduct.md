@@ -14,7 +14,7 @@
 
 
 ### How can I report a violation?
-- We have an email address set up that is monitored by administrators. When you report a violation please include the GitHub User Name of the person violating the code of conduct, the reason they have been flagged as violating the code and link to the area (if applicable). 
+- We have an email address set up that is monitored by administrators (conduct@valocityglobal.com). When you report a violation please include the GitHub User Name of the person violating the code of conduct, the reason they have been flagged as violating the code and link to the area (if applicable). 
 
 ### What do I include in my violation report?
 - Your contact info (so we can get in touch with you if we need to follow up)
